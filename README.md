@@ -31,6 +31,10 @@ These are English 1.0 captures from one continuous emulator session, at twice th
 </tr>
 </table>
 
+## Gameplay video
+
+[Watch the English 1.0 gameplay video](https://youtu.be/6EHGL7Nrwgg) · The recording shows English 1.0 in one continuous PCSX-ReARMed session from power-on, with the original game audio. The controller inputs were scripted in advance, so the play is not live. No save states, memory edits or level skips were used. It covers the opening film, Options, all three minigames, saving, Area 1 Stages 1 and 2, a photo booth, the album and continuing from a save.
+
 ## Translation features and coverage
 
 - English text for all 204 in-game messages: signs, tutorials, character dialogue, hints and memory card messages.
@@ -56,6 +60,8 @@ These are English 1.0 captures from one continuous emulator session, at twice th
 ## Installation requirements
 
 Use the original Japanese PlayStation edition of *Kyoro-chan no Purikura Daisakusen* (**SLPS-01692**, NTSC-J). The supported dump matches the Redump entry *Kyoro-chan no Prikura Daisakusen (Japan)*. It is one raw **MODE2/2352** track of 148,550 sectors, in a 349,389,600-byte BIN with a matching CUE.
+
+**Patch method:** one standalone BPS patch, `Project_Cocoa_English_1.0.bps`, for that Track 01 BIN. Apply it with Floating IPS or any other BPS patcher. It produces the complete English 1.0 image, including the film captions.
 
 1. Back up your game files. Download `Project_Cocoa_English_1.0.zip` under **Assets**, check its SHA-256 and extract it. GitHub's automatic source archives do not include the patch.
 2. Use a BPS patcher such as Floating IPS to apply `Project_Cocoa_English_1.0.bps` to the verified Japanese BIN. Save the result as a new file.
