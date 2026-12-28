@@ -6,7 +6,9 @@ Kyoro-chan, the bird mascot of Morinaga's ChocoBall chocolates, sets out to find
 
 Project Cocoa English 1.0 is a free English translation for the Japanese PlayStation disc **SLPS-01692**.
 
-[**Download English 1.0**](https://github.com/Crisito87/project-cocoa/releases/download/v1.0/Project_Cocoa_English_1.0.zip) · [Installation guide](INSTALL.md) · [FAQ](FAQ.md) · [Known issues](KNOWN_ISSUES.md) · [Report a bug](https://github.com/Crisito87/project-cocoa/issues)
+[**BPS (ZIP)**](https://github.com/Crisito87/project-cocoa/releases/download/v1.0/Project_Cocoa_English_1.0.zip) · [**xdelta3/VCDIFF**](https://github.com/Crisito87/project-cocoa/releases/download/v1.0/Project_Cocoa_English_1.0.xdelta) · [SHA-256](https://github.com/Crisito87/project-cocoa/releases/download/v1.0/Project_Cocoa_English_1.0_SHA256SUMS.txt) · [Installation guide](INSTALL.md) · [FAQ](FAQ.md) · [Known issues](KNOWN_ISSUES.md) · [Report a bug](https://github.com/Crisito87/project-cocoa/issues)
+
+Choose **one** patch. Both produce the same complete image, byte for byte. Both include the English movie captions.
 
 ## Screenshots
 
@@ -61,10 +63,8 @@ These are English 1.0 captures from one continuous emulator session, at twice th
 
 Use the original Japanese PlayStation edition of *Kyoro-chan no Purikura Daisakusen* (**SLPS-01692**, NTSC-J). The supported dump matches the Redump entry *Kyoro-chan no Prikura Daisakusen (Japan)*. It is one raw **MODE2/2352** track of 148,550 sectors, in a 349,389,600-byte BIN with a matching CUE.
 
-**Patch method:** one standalone BPS patch, `Project_Cocoa_English_1.0.bps`, for that Track 01 BIN. Apply it with Floating IPS or any other BPS patcher. It produces the complete English 1.0 image, including the film captions.
-
-1. Back up your game files. Download `Project_Cocoa_English_1.0.zip` under **Assets**, check its SHA-256 and extract it. GitHub's automatic source archives do not include the patch.
-2. Use a BPS patcher such as Floating IPS to apply `Project_Cocoa_English_1.0.bps` to the verified Japanese BIN. Save the result as a new file.
+1. Back up your original files and saves. Choose the BPS inside the ZIP or the separate xdelta.
+2. Use Floating IPS for BPS or Delta Patcher for xdelta. Apply your patch once to a copy of the Japanese BIN and keep the output in a new folder.
 3. Check the English BIN's hash. Copy the CUE, change the file name inside it to the English BIN and open the copy in a PlayStation emulator.
 
 [Complete installation guide and sample CUE](INSTALL.md)
